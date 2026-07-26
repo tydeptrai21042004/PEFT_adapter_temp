@@ -1,0 +1,14 @@
+{
+  "CNN main.py": "source_roots/runtime/src/dt1d_unified/runners/cnn/train.py",
+  "ViT train.py": "source_roots/runtime/src/dt1d_unified/runners/vit/train.py",
+  "CNN datasets/": "source_roots/data/src/dt1d_unified/data/cnn/",
+  "ViT src/data/": "source_roots/data/src/dt1d_unified/data/vit/",
+  "CNN models/": "source_roots/models/src/dt1d_unified/models/cnn/",
+  "ViT src/models/": "source_roots/models/src/dt1d_unified/models/vit/",
+  "CNN engine.py": "source_roots/runtime/src/dt1d_unified/engine/cnn/trainer.py",
+  "ViT src/engine/": "source_roots/runtime/src/dt1d_unified/engine/vit/",
+  "CNN utils.py": "source_roots/runtime/src/dt1d_unified/utils/cnn/runtime.py",
+  "ViT src/utils/": "source_roots/runtime/src/dt1d_unified/utils/vit/",
+  "ViT src/configs/": "source_roots/core/src/dt1d_unified/configs/vit/",
+  "ViT src/solver/": "source_roots/runtime/src/dt1d_unified/solver/vit/"
+}

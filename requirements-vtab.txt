@@ -1,0 +1,2 @@
+tensorflow-datasets>=4.9
+tensorflow-addons>=0.23

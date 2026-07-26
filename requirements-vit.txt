@@ -1,0 +1,6 @@
+fvcore>=0.1.5
+iopath>=0.1.10
+simplejson>=3.19
+termcolor>=2.3
+six>=1.16
+ml-collections>=0.1.1

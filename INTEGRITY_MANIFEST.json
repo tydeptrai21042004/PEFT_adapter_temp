@@ -1,0 +1,373 @@
+{
+  "canonical_proposal": {
+    "original": "hcc-vit-main(13).zip::src/models/vit_adapter/hcc_adapter.py",
+    "new": "source_roots/core/src/dt1d_unified/proposal/dt1d.py",
+    "sha256": "f1e31694a77730e3b733ac243075fc69117b53e15b41e837633719f79186ea3e",
+    "exact_copy": true
+  },
+  "cnn_proposal_reference": {
+    "original": "1D-DT-ADAPTER-main(34).zip::models/hcc_adapter.py",
+    "new": "source_roots/models/src/dt1d_unified/models/cnn/hcc_adapter_original_preserved.py",
+    "sha256": "629c96c5fb263c50c019fd85e44de37f30e101eb39f9dcfc4988c26575840597",
+    "exact_copy": true
+  },
+  "preserved_original_entrypoints": [
+    {
+      "original": "1D-DT-ADAPTER-main(34).zip::main.py",
+      "new": "source_roots/runtime/src/dt1d_unified/runners/cnn/train_original_preserved.py",
+      "sha256": "a993751bd3030e6e421125e2177370ab18e80d4d414baa949b83142f8826970a",
+      "exact_copy": true
+    },
+    {
+      "original": "1D-DT-ADAPTER-main(34).zip::models/__init__.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/builder_original_preserved.py",
+      "sha256": "94a041bdee27a05e883850ef4bca1a0add16dedeab66cbb1c338c8344fec799a",
+      "exact_copy": true
+    },
+    {
+      "original": "hcc-vit-main(13).zip::train.py",
+      "new": "source_roots/runtime/src/dt1d_unified/runners/vit/train_original_preserved.py",
+      "sha256": "54ec64ac3a8bd54064f6a0407e56ac41053fe2a57eeeda6d1ab608f26abcdb67",
+      "exact_copy": true
+    }
+  ],
+  "baseline_exact_copies": [
+    {
+      "category": "cnn_baseline_module",
+      "original": "1D-DT-ADAPTER-main(34).zip::models/tuning_modules/__init__.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/tuning_modules/__init__.py",
+      "original_sha256": "49247442c5805c0015d15158e2f638446145c3a15a3aad9d5e983ce394efac93",
+      "new_sha256": "49247442c5805c0015d15158e2f638446145c3a15a3aad9d5e983ce394efac93",
+      "exact_copy": true,
+      "runtime_sha256": "49247442c5805c0015d15158e2f638446145c3a15a3aad9d5e983ce394efac93",
+      "semantic_sha256_without_imports": "ae06fd8cc1e9d2491d241ca49cd24e21ef90268e91ce7fc23137f494a16efdaf",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "cnn_baseline_module",
+      "original": "1D-DT-ADAPTER-main(34).zip::models/tuning_modules/bam_adapter.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/tuning_modules/bam_adapter.py",
+      "original_sha256": "a7e08435df4ddd3d893d21528b455dcff80ad035081abec0d47c1445c57623de",
+      "new_sha256": "a7e08435df4ddd3d893d21528b455dcff80ad035081abec0d47c1445c57623de",
+      "exact_copy": true,
+      "runtime_sha256": "a7e08435df4ddd3d893d21528b455dcff80ad035081abec0d47c1445c57623de",
+      "semantic_sha256_without_imports": "00737b6825216d9a04b1d56dacbf0d9995e680c2a96e0b6683d594113a21c77d",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "cnn_baseline_module",
+      "original": "1D-DT-ADAPTER-main(34).zip::models/tuning_modules/conv_adapter.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/tuning_modules/conv_adapter.py",
+      "original_sha256": "84e2f6ac3a3ee24aaec75e1cdbbf6a258dd8dd3fce42466d3f313c0773744d4c",
+      "new_sha256": "84e2f6ac3a3ee24aaec75e1cdbbf6a258dd8dd3fce42466d3f313c0773744d4c",
+      "exact_copy": true,
+      "runtime_sha256": "84e2f6ac3a3ee24aaec75e1cdbbf6a258dd8dd3fce42466d3f313c0773744d4c",
+      "semantic_sha256_without_imports": "3b76b42b8d81d6a481971dc1074d7c8be9c9508d362c1a231b290469c470df26",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "cnn_baseline_module",
+      "original": "1D-DT-ADAPTER-main(34).zip::models/tuning_modules/lora_conv.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/tuning_modules/lora_conv.py",
+      "original_sha256": "5afb262aed5a12cecb9a5e6001069cda8f1c4c6af6866562d48bb7004fa65455",
+      "new_sha256": "5afb262aed5a12cecb9a5e6001069cda8f1c4c6af6866562d48bb7004fa65455",
+      "exact_copy": true,
+      "runtime_sha256": "5afb262aed5a12cecb9a5e6001069cda8f1c4c6af6866562d48bb7004fa65455",
+      "semantic_sha256_without_imports": "b4594179aa373abefde967c4f1b32da2fb3f37ffbdf6fc15c2d0c9cc6adcc29f",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "cnn_baseline_module",
+      "original": "1D-DT-ADAPTER-main(34).zip::models/tuning_modules/program_module.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/tuning_modules/program_module.py",
+      "original_sha256": "821e7a9868d4986fd1cb1dfbff15eeed028227b168022e24b4dd60e9a63720a0",
+      "new_sha256": "821e7a9868d4986fd1cb1dfbff15eeed028227b168022e24b4dd60e9a63720a0",
+      "exact_copy": true,
+      "runtime_sha256": "821e7a9868d4986fd1cb1dfbff15eeed028227b168022e24b4dd60e9a63720a0",
+      "semantic_sha256_without_imports": "8643b8fa4d0a55e6beadd6508942d0a92d2bf219076dd9c0cbf3862dcd68ce4f",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "cnn_baseline_module",
+      "original": "1D-DT-ADAPTER-main(34).zip::models/tuning_modules/prompter.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/tuning_modules/prompter.py",
+      "original_sha256": "a086628102634f338a32cc01b83200cd545c4a69a05d14d41f7204405b2dd9fe",
+      "new_sha256": "a086628102634f338a32cc01b83200cd545c4a69a05d14d41f7204405b2dd9fe",
+      "exact_copy": true,
+      "runtime_sha256": "a086628102634f338a32cc01b83200cd545c4a69a05d14d41f7204405b2dd9fe",
+      "semantic_sha256_without_imports": "95807c88af0ad8da62765ff7ab1b42171066893d9e93a722065a9e7865946f74",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "cnn_baseline_module",
+      "original": "1D-DT-ADAPTER-main(34).zip::models/tuning_modules/residual_adapter.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/tuning_modules/residual_adapter.py",
+      "original_sha256": "b870c461b1a73b00b81f529083a4a1db2c4db9af172b2ea08a07af4110edf58d",
+      "new_sha256": "b870c461b1a73b00b81f529083a4a1db2c4db9af172b2ea08a07af4110edf58d",
+      "exact_copy": true,
+      "runtime_sha256": "b870c461b1a73b00b81f529083a4a1db2c4db9af172b2ea08a07af4110edf58d",
+      "semantic_sha256_without_imports": "7c77ac051f2d76b237fbb435e19dbf950e8d0a7ae056f8cb7979bc7f8e7649af",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "cnn_baseline_module",
+      "original": "1D-DT-ADAPTER-main(34).zip::models/tuning_modules/side_tuning.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/tuning_modules/side_tuning.py",
+      "original_sha256": "726349f9452afde031063f1f3d6e3a930461525bba3e5392f0d505beef5838bc",
+      "new_sha256": "726349f9452afde031063f1f3d6e3a930461525bba3e5392f0d505beef5838bc",
+      "exact_copy": true,
+      "runtime_sha256": "726349f9452afde031063f1f3d6e3a930461525bba3e5392f0d505beef5838bc",
+      "semantic_sha256_without_imports": "9ef50586c1a017a96cacd94dac6f4f93ad1fe72f2ef18d8c3414a62cea636b08",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "cnn_baseline_module",
+      "original": "1D-DT-ADAPTER-main(34).zip::models/tuning_modules/ssf.py",
+      "new": "source_roots/models/src/dt1d_unified/models/cnn/tuning_modules/ssf.py",
+      "original_sha256": "2a910c3b21f5601e59a4a3fafff2be12f8ed4a767cac176fe3497e5e242d0ea3",
+      "new_sha256": "2a910c3b21f5601e59a4a3fafff2be12f8ed4a767cac176fe3497e5e242d0ea3",
+      "exact_copy": true,
+      "runtime_sha256": "2a910c3b21f5601e59a4a3fafff2be12f8ed4a767cac176fe3497e5e242d0ea3",
+      "semantic_sha256_without_imports": "2f2fa0571b70bf78294c87b6805ec8037300cf5838101cd008cc7d02aec2ede9",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/build_model.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/build_model.py",
+      "original_sha256": "4712b2a1b10e13c1fea079cc5d19cbcd93f761971f429f7005e0a5c1486cf1cc",
+      "new_sha256": "4712b2a1b10e13c1fea079cc5d19cbcd93f761971f429f7005e0a5c1486cf1cc",
+      "exact_copy": false,
+      "runtime_sha256": "96beda0498eeee400c7f51e29d5b4920e8b7c26cc5cec074c123049c3b7e33b5",
+      "semantic_sha256_without_imports": "a60e15cf911380b03951cb5fbf959c4ceb39bcb1b2d377b7adbed25465879e51",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/build_vit_backbone.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/build_vit_backbone.py",
+      "original_sha256": "9d8d33c89852013854c46fd950724929cebee7e9c51a367827f856d61d8eb576",
+      "new_sha256": "9d8d33c89852013854c46fd950724929cebee7e9c51a367827f856d61d8eb576",
+      "exact_copy": true,
+      "runtime_sha256": "9d8d33c89852013854c46fd950724929cebee7e9c51a367827f856d61d8eb576",
+      "semantic_sha256_without_imports": "a2b344fceb4b7310b202d890aa7701bf5c742b410aba9e9af8313bb204e5c727",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/convnext.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/convnext.py",
+      "original_sha256": "bff84438f693a651e0496c7127c093c87112178d53a12f281b49909d202dd94b",
+      "new_sha256": "bff84438f693a651e0496c7127c093c87112178d53a12f281b49909d202dd94b",
+      "exact_copy": false,
+      "runtime_sha256": "27d550fef94fafe60161b02350f2fff2ac989a52a119b88069d0d681a50a0fe7",
+      "semantic_sha256_without_imports": "f86c105ee64e8f68fb9903d9a6edf1f05bd56fad036b9a06267ed4e809589511",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/convnext_backbone/convnext.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/convnext_backbone/convnext.py",
+      "original_sha256": "174ef2a61611c23434baa28fe4c01a2790314a5d603f80e1c5336de243e25f77",
+      "new_sha256": "174ef2a61611c23434baa28fe4c01a2790314a5d603f80e1c5336de243e25f77",
+      "exact_copy": true,
+      "runtime_sha256": "174ef2a61611c23434baa28fe4c01a2790314a5d603f80e1c5336de243e25f77",
+      "semantic_sha256_without_imports": "9e3d7ab664033dfc82f68b665e62a24f04ee04c40c8a04ddb034da2b71eee6cb",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/mlp.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/mlp.py",
+      "original_sha256": "2c200d412fe275517981877d24d53915bbb2155257d6721c8fac948591b2c6d9",
+      "new_sha256": "2c200d412fe275517981877d24d53915bbb2155257d6721c8fac948591b2c6d9",
+      "exact_copy": false,
+      "runtime_sha256": "2a44df2e409791dc7a0f61a43906c379105c2266add23cee5e4295610e2b9a26",
+      "semantic_sha256_without_imports": "d1b7ea8b9c890086f12d9a3345102173b67a0cca91a460cd95d0f29a3d275073",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/resnet.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/resnet.py",
+      "original_sha256": "f3beda55b76703a10c0997c96614760fc2691bc2d25e327a311137a9b09f2a49",
+      "new_sha256": "f3beda55b76703a10c0997c96614760fc2691bc2d25e327a311137a9b09f2a49",
+      "exact_copy": false,
+      "runtime_sha256": "3020248e559426fc193e810fc5c8ce3412d03180be4c233208fc8260a18a3444",
+      "semantic_sha256_without_imports": "cc9ee4303b8eb10ff72c7d8cb76a44009912c345fe274702c6b5b896f6546795",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_adapter/adapter_block.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_adapter/adapter_block.py",
+      "original_sha256": "724ad1951a9075a6444ccf86ac04338808d49b2cc5e4f042ecbe2985e355e89c",
+      "new_sha256": "724ad1951a9075a6444ccf86ac04338808d49b2cc5e4f042ecbe2985e355e89c",
+      "exact_copy": false,
+      "runtime_sha256": "2acb6c6904436556d3f4c1362d15b4d2e0b4ff922e5f8cd839a647786f38dc5c",
+      "semantic_sha256_without_imports": "f6acb164187e71d29e4454b770203275fd385cf6a68c609c2c2781900d23a72a",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_proposal_reference",
+      "original": "hcc-vit-main(13).zip::src/models/vit_adapter/hcc_adapter.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_adapter/hcc_adapter_original_preserved.py",
+      "original_sha256": "f1e31694a77730e3b733ac243075fc69117b53e15b41e837633719f79186ea3e",
+      "new_sha256": "f1e31694a77730e3b733ac243075fc69117b53e15b41e837633719f79186ea3e",
+      "exact_copy": true,
+      "runtime_sha256": "f1e31694a77730e3b733ac243075fc69117b53e15b41e837633719f79186ea3e",
+      "semantic_sha256_without_imports": "6f44c8786bc47a181856b38d7c562f730d393125a4ab9516c6435c5c298cf781",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_adapter/vit.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_adapter/vit.py",
+      "original_sha256": "585ba670c0d603633ac3faf2491b5044874cd5ca9f613f92b3249b051b19852f",
+      "new_sha256": "585ba670c0d603633ac3faf2491b5044874cd5ca9f613f92b3249b051b19852f",
+      "exact_copy": false,
+      "runtime_sha256": "83615649483247de0fc587c649521cbea8d3b0827f162a10d0139445c3f14f0f",
+      "semantic_sha256_without_imports": "414bb43369965e746464d6fd2ace8916b2e095bdbde719aea62c0f9e5a3f6c00",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_adapter/vit_mae.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_adapter/vit_mae.py",
+      "original_sha256": "31ddb8da7c827f72a78a84fcd23400e4ec5159156b3e9baaa760a4c0aae9e865",
+      "new_sha256": "31ddb8da7c827f72a78a84fcd23400e4ec5159156b3e9baaa760a4c0aae9e865",
+      "exact_copy": false,
+      "runtime_sha256": "148bfc025e846ce14263c6b46db14fa4d277a34f289e4b87f261ec00c500b985",
+      "semantic_sha256_without_imports": "db2aecb76a5aef9dce091da9234b27dbe71382ec58c9559abae868752a057fee",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_adapter/vit_moco.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_adapter/vit_moco.py",
+      "original_sha256": "a55b173e233026383016129d4b4a84b7b0d13f2af83a16b660a9cb417fde7aa7",
+      "new_sha256": "a55b173e233026383016129d4b4a84b7b0d13f2af83a16b660a9cb417fde7aa7",
+      "exact_copy": false,
+      "runtime_sha256": "52021e51f96ec09106c8758361f3d68cae136ffc31be9c3a61c2abef8b8636ac",
+      "semantic_sha256_without_imports": "862a700608e66c14b2dd58a852dd732e8e3b338f1cf8c4b3302794987fe61e50",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_backbones/swin_transformer.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_backbones/swin_transformer.py",
+      "original_sha256": "579ac0ea04e90800396944cb1de821d2acaa2b32b76bea5a07c100aaa3b7cc62",
+      "new_sha256": "579ac0ea04e90800396944cb1de821d2acaa2b32b76bea5a07c100aaa3b7cc62",
+      "exact_copy": false,
+      "runtime_sha256": "7e8b50c3cec44a3aa15883bd5567aba599ddcb2db6a3e6c28a62a134207cb58c",
+      "semantic_sha256_without_imports": "57745f8fbc75e2e083410b9562569a4e11611134f16979f099bb558a3089c034",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_backbones/vit.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_backbones/vit.py",
+      "original_sha256": "f60b270008164b0cc88db5fbafb19d2c28f7c7b77b857a7fff4b10b747c79ffe",
+      "new_sha256": "f60b270008164b0cc88db5fbafb19d2c28f7c7b77b857a7fff4b10b747c79ffe",
+      "exact_copy": false,
+      "runtime_sha256": "0db9d99f32e1c8a14b58bac3e59f6f55c146a17dca2934ccdb9fa7959d8d7b40",
+      "semantic_sha256_without_imports": "c896c6605cfcc7184f5f7ea4de5f0c739351f026026f297cf2e62da77b0568f3",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_backbones/vit_mae.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_backbones/vit_mae.py",
+      "original_sha256": "a045d131df52d529f09c593b60da597df1bfe6ea96edcd099e418c767f91cd17",
+      "new_sha256": "a045d131df52d529f09c593b60da597df1bfe6ea96edcd099e418c767f91cd17",
+      "exact_copy": true,
+      "runtime_sha256": "a045d131df52d529f09c593b60da597df1bfe6ea96edcd099e418c767f91cd17",
+      "semantic_sha256_without_imports": "13bd88f59565403d4cf32ac9c7c9988c3e9a6d2122459bb0a8383ba866d8595d",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_backbones/vit_moco.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_backbones/vit_moco.py",
+      "original_sha256": "ac12eaf8dd6b80d80ee11d72489d3c82a2a8713501474b9eff48fb35a3246854",
+      "new_sha256": "ac12eaf8dd6b80d80ee11d72489d3c82a2a8713501474b9eff48fb35a3246854",
+      "exact_copy": true,
+      "runtime_sha256": "ac12eaf8dd6b80d80ee11d72489d3c82a2a8713501474b9eff48fb35a3246854",
+      "semantic_sha256_without_imports": "b4feddca2a506fba42af5e500bde454f2cfee6478b4266d8368c5518b6cbffd9",
+      "preservation": "exact_copy"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_models.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_models.py",
+      "original_sha256": "703a2406cb9db17a8750f251e2e76cd647fd23d7c00b9efbbc71d262d1455db7",
+      "new_sha256": "703a2406cb9db17a8750f251e2e76cd647fd23d7c00b9efbbc71d262d1455db7",
+      "exact_copy": false,
+      "runtime_sha256": "6c3e2bda079acd2e61fc55df26c90ee49981d4c38daa6e9153133f8d6453e209",
+      "semantic_sha256_without_imports": "6012f583180539f5fcff062d9a519f4d6324b138483d8e7c02139c75a18b75b1",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_prompt/swin_transformer.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_prompt/swin_transformer.py",
+      "original_sha256": "6d3a015cc27fd719328197ed72bf26901301c91a82272527c8da825ae00ebc47",
+      "new_sha256": "6d3a015cc27fd719328197ed72bf26901301c91a82272527c8da825ae00ebc47",
+      "exact_copy": false,
+      "runtime_sha256": "6027375d0a1cedf2b55e342f21b7a4c1003ca7ff5f09059a620bfcc4aa8c1fb4",
+      "semantic_sha256_without_imports": "1cb2c6ab9439a0331a8c96e3d80c7e738db9474d2c15d3ebd927ad1d3982a68a",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_prompt/vit.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_prompt/vit.py",
+      "original_sha256": "06613eabb95b3b488c46957334bf4cf0d6fbe875afff9785eb1787d09581af1a",
+      "new_sha256": "06613eabb95b3b488c46957334bf4cf0d6fbe875afff9785eb1787d09581af1a",
+      "exact_copy": false,
+      "runtime_sha256": "e69029f88b91a0db35210fc848818645822694322b8e0424fa762700fcb520fb",
+      "semantic_sha256_without_imports": "8c27b52716c0cdafedd978ea1d96f97597de56a77a0adb776098a74f46dfd359",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_prompt/vit_ablations.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_prompt/vit_ablations.py",
+      "original_sha256": "a49b2a6d49ad48e390d540eb1af7ad1dd7877fd165bd7d4a93a561b5be133291",
+      "new_sha256": "a49b2a6d49ad48e390d540eb1af7ad1dd7877fd165bd7d4a93a561b5be133291",
+      "exact_copy": false,
+      "runtime_sha256": "8abbec6412de8651c7847dabffdb7295f6a76ec52a888311c5e314aa637a7218",
+      "semantic_sha256_without_imports": "dcd5884dfd8f014f292343949424369430a1d188c9decf6a0cc641d5933b924c",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_prompt/vit_mae.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_prompt/vit_mae.py",
+      "original_sha256": "6ee747aef45135002c050c72009349076403b73ca75afb0586e937780d6678f8",
+      "new_sha256": "6ee747aef45135002c050c72009349076403b73ca75afb0586e937780d6678f8",
+      "exact_copy": false,
+      "runtime_sha256": "8988989953b9754175a407389c180fc0dafdc531f6719b0f2ac823690947dde3",
+      "semantic_sha256_without_imports": "039cc9416f21bdc52b3474bacf82b8b72f2e75722888e15ba3ae94a78e5a7ad3",
+      "preservation": "namespace_imports_only"
+    },
+    {
+      "category": "vit_baseline_or_backbone_module",
+      "original": "hcc-vit-main(13).zip::src/models/vit_prompt/vit_moco.py",
+      "new": "source_roots/models/src/dt1d_unified/models/vit/vit_prompt/vit_moco.py",
+      "original_sha256": "e30c8fb0420e8a1ff6b64dd2137a91e2c120a8e4e15d7e9b1f6419cbd72438e9",
+      "new_sha256": "e30c8fb0420e8a1ff6b64dd2137a91e2c120a8e4e15d7e9b1f6419cbd72438e9",
+      "exact_copy": false,
+      "runtime_sha256": "76734fb088de128a5083772b1cb6af99a229b783488832b13540381e83a2ecba",
+      "semantic_sha256_without_imports": "bd08aeadf257930ae66096be2e01e6d11e039f6c67a1c24f1990dfa1facc6087",
+      "preservation": "namespace_imports_only"
+    }
+  ],
+  "summary": {
+    "layout": "single concern-first package with shared configs/data/engine/models/solver/utils/runners/tools roots",
+    "baseline_files_total": 30,
+    "baseline_exact_runtime_files": 14,
+    "baseline_namespace_import_only_files": 16,
+    "baseline_semantic_verification": "AST equality after removing import statements"
+  }
+}

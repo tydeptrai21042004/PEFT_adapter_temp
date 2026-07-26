@@ -1,0 +1,4 @@
+wandb>=0.16
+open-clip-torch>=2.24
+opencv-python>=4.8
+pycocotools>=2.0.7
